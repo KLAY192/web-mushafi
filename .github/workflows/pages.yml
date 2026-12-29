@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Requires the repository to be Public (on GitHub Free) and GitHub Pages
-# enabled with Source = "GitHub Actions".
-# Once enabled, you can re-enable `push: branches: [main]` below.
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
