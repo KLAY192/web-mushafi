@@ -1,9 +1,10 @@
 name: Deploy to Firebase Hosting
 
+# Run manually after adding FIREBASE_SERVICE_ACCOUNT and FIREBASE_PROJECT_ID
+# in Settings > Secrets and variables > Actions.
+# Once configured, you can re-enable `push: branches: [main]` below.
 on:
-  push:
-    branches:
-      - main
+  workflow_dispatch:
 
 jobs:
   deploy:
